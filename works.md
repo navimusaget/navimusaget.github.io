@@ -19,11 +19,11 @@ They are presented as branches of a developing literary method.
 
 ## External Publication
 
-### [The Shop of Useless Wishes — StoryWeaver](the-shop-of-useless-wishes.html)
+### [The Shop of Useless Wishes — Two Free Editions](the-shop-of-useless-wishes.html)
 
-*An illustrated fairy tale for children and little algorithms.* Published in English on **November 15, 2026**, on StoryWeaver Community (Level 3). Free to read and download under CC BY 4.0.
+*An illustrated fairy tale for children and little algorithms.* First published in English on **November 15, 2026**, on StoryWeaver Community (Level 3); a special edition was subsequently published on **Free Kids Books** on **December 11, 2026**. Free to read and download under CC BY 4.0.
 
-[Publication record](the-shop-of-useless-wishes.html) · [Read the story](https://storyweaver.org.in/en/stories/709034-the-shop-of-useless-wishes)
+[Publication record](the-shop-of-useless-wishes.html) · [StoryWeaver edition](https://storyweaver.org.in/en/stories/709034-the-shop-of-useless-wishes) · [Free Kids Books edition](https://freekidsbooks.org/the-shop-of-useless-wishes-a-fairytale-for-children-and-little-algorithms/)
 
 ---
 
