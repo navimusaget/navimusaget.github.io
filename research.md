@@ -14,6 +14,16 @@ The DOI is the primary persistent citation link for each Zenodo-hosted publicati
 
 ## Research Publications — 2026
 
+### The Ant Library: Swarm Literature and the Birth of Collective Authorship
+
+**12 December 2026 · Literary-philosophical book · English edition v1.0 · Mierill**
+
+Creative credit: Navi Musaget and Ipa. Bibliographic author: Navi Musaget.
+
+[DOI](https://doi.org/10.5281/zenodo.25136816) · [Zenodo — free PDF](https://zenodo.org/records/25136816) · [MIERILL](https://mierill.com/)
+
+Develops three related concepts — *Atomic Authorship*, *Swarm Literature*, and *Collective Authorial Identity* — through an inquiry into identifiable creative contributions, emergent literary meaning, and the continuity of collective authorship. The book sets out the conceptual foundations and research hypotheses of the MIERILL literary experiment, rather than reporting completed empirical validation.
+
 ### IIPSEON: Artificial Individuation as a Causal-Historical Process
 
 **28 October 2026 · Philosophical preprint · v1.0**
