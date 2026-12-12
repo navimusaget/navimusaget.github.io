@@ -9,6 +9,12 @@ This page records verifiable developments in the Navi Musaget literary and resea
 
 ## 2026
 
+### December 11, 2026 — Second free edition of illustrated fairy tale published
+
+**THE SHOP OF USELESS WISHES** by Navi Musaget was published on **Free Kids Books** as a special edition prepared for the platform. The illustrated English-language fairy tale is available for free reading and PDF download, with copyright retained by the author and the CC BY 4.0 license stated in the edition.
+
+[Publication record](the-shop-of-useless-wishes.html) · [Read on Free Kids Books](https://freekidsbooks.org/the-shop-of-useless-wishes-a-fairytale-for-children-and-little-algorithms/)
+
 ### November 15, 2026 — Illustrated fairy tale published
 
 **THE SHOP OF USELESS WISHES** by Navi Musaget was published in English on Pratham Books' StoryWeaver platform. The 20-page illustrated fairy tale is freely available to read and download under the CC BY 4.0 license.
