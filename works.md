@@ -11,6 +11,18 @@ They are presented as branches of a developing literary method.
 
 ---
 
+## Literary and Philosophical Nonfiction
+
+### [The Ant Library: Swarm Literature and the Birth of Collective Authorship](https://doi.org/10.5281/zenodo.25136816)
+
+Navi Musaget and Ipa · Mierill · December 12, 2026. Published English edition v1.0, freely available on Zenodo.
+
+A book about the nature of collective creativity, individual contributions, and the possibility of a collective authorial identity. It introduces the conceptual foundations of the [MIERILL literary project](https://mierill.com/).
+
+[Free PDF — Zenodo](https://zenodo.org/records/25136816) · [Research record](research.html#the-ant-library-swarm-literature-and-the-birth-of-collective-authorship)
+
+---
+
 ## Completed Manuscript — Publication Under Consideration
 
 **[WHAT IF I'M A GOAT?](what-if-im-a-goat.html)** — four works of speculative fiction (2026). Completed English-language manuscript; the collection has not yet been released. [Author-site book page](https://navimusaget.com/books/what-if-i-m-a-goat).
