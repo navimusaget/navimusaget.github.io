@@ -9,6 +9,12 @@ This page records verifiable developments in the Navi Musaget literary and resea
 
 ## 2026
 
+### December 12, 2026 — The Ant Library published
+
+**THE ANT LIBRARY: Swarm Literature and the Birth of Collective Authorship** (Navi Musaget and Ipa) was published by **Mierill** as a freely accessible English-language book on Zenodo, version 1.0. It presents the literary and philosophical foundations of the MIERILL experiment. The bibliographic record is also listed in ORCID.
+
+[DOI — free edition](https://doi.org/10.5281/zenodo.25136816) · [Research record](research.html#the-ant-library-swarm-literature-and-the-birth-of-collective-authorship) · [MIERILL](https://mierill.com/)
+
 ### December 11, 2026 — Second free edition of illustrated fairy tale published
 
 **THE SHOP OF USELESS WISHES** by Navi Musaget was published on **Free Kids Books** as a special edition prepared for the platform. The illustrated English-language fairy tale is available for free reading and PDF download, with copyright retained by the author and the CC BY 4.0 license stated in the edition.
