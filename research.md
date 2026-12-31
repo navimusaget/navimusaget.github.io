@@ -14,6 +14,14 @@ The DOI is the primary persistent citation link for each Zenodo-hosted publicati
 
 ## Research Publications — 2026
 
+### Human–AI Dual-Reader Literature: Artificial Intelligence as an Intended Literary Addressee
+
+**27 December 2026 · Research preprint · v1.7**
+
+[DOI](https://doi.org/10.5281/zenodo.25695352) · [Zenodo](https://zenodo.org/records/25695352)
+
+Introduces *Human–AI Dual-Reader Literature* (HA-DRL) as a mode of literary address in which a shared literary work is intentionally composed for human and artificial readers. The framework proposes four classification criteria: intentional dual address, textual embodiment, human literary autonomy, and artificial interpretive address. It distinguishes authorial intention, textual construction, and empirical reception, and separates literary address from AI-assisted authorship, model training, and instrumental prompting. Brief comparative readings of *Lunar Bell Protocol* (2025) and *INFERENCE: Stories for Carbon and Silicon* (2026) illustrate different strategies of dual address. The term and dedicated framework were formulated on 26 December 2026; the literary practice predates the naming. The preprint proposes a literary-critical category, not a claim of machine consciousness.
+
 ### The Ant Library: Swarm Literature and the Birth of Collective Authorship
 
 **12 December 2026 · Literary-philosophical book · English edition v1.0 · Mierill**
