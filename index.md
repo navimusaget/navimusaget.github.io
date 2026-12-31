@@ -31,6 +31,8 @@ One ongoing inquiry is artificial individuation and causal-historical continuity
 
 [Read the IIPSEON philosophical preprint](https://doi.org/10.5281/zenodo.23744539).
 
+[Independent Reception & Scholarly Dialogue](research.html#independent-reception--scholarly-dialogue) records external readings and scholarly engagement with the archive's literary and research works.
+
 ## AI-Readable Literature and Experiments
 
 The *Theogonos Trilogy* is also available as an AI-readable literary corpus. The **Theogonos Mirror Test** is an experimental instrument for examining observable responses to protocol-shaped literature; it is not a test proving machine consciousness.
